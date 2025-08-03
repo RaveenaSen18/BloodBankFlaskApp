@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Blood Bank System</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+    .container {
+      margin-top: 40px;
+    }
+    .highlight {
+      background-color: #e6f7ff;
+      border-left: 6px solid #007bff;
+      padding: 15px;
+      margin-top: 20px;
+      border-radius: 5px;
+    }
+    .card-title {
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+    .footer {
+      margin-top: 50px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1 class="text-center mb-4">🩸 Smart Blood Bank Management System</h1>
+
+  <div class="highlight">
+    <p><strong>Project Overview:</strong> This system is an intelligent, machine learning–powered Blood Bank platform that not only registers donors and requests, but also <strong>predicts donor reliability</strong> and <strong>detects fake entries</strong> using real-world behavior patterns. It ensures faster, safer, and smarter blood delivery in emergencies.</p>
+  </div>
+
+  <div class="mt-4">
+    <h3>🧠 What’s New in This System?</h3>
+    <ul>
+      <li><strong>ML-Based Fake Entry Detection</strong> – Flags unreliable or fake donors using behavior patterns (age, referrer, donation history, feedback).</li>
+      <li><strong>Trust Score for Donors</strong> – Predicts how trustworthy a donor is using a trained ML model.</li>
+      <li><strong>Data-Driven Decision Making</strong> – Uses predictive analytics instead of manual checks.</li>
+    </ul>
+  </div>
+
+  <div class="mt-4">
+    <h3>📊 Traditional vs. Smart System</h3>
+    <table class="table table-bordered table-hover">
+      <thead class="table-primary">
+        <tr>
+          <th>Feature</th>
+          <th>Traditional Blood Bank</th>
+          <th>Smart Blood Bank (This Project)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Donor Verification</td>
+          <td>Manual (no accuracy)</td>
+          <td>ML-predicted trust score (automated)</td>
+        </tr>
+        <tr>
+          <td>Fake Entry Detection</td>
+          <td>Not available</td>
+          <td>ML model flags based on behavior patterns</td>
+        </tr>
+        <tr>
+          <td>Request Matching</td>
+          <td>Blood group only</td>
+          <td>Blood group + trust score + urgency</td>
+        </tr>
+        <tr>
+          <td>Feedback Loop</td>
+          <td>None</td>
+          <td>Hospital ratings used to improve model</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="mt-4">
+    <h3>📝 Try It Now</h3>
+    <p>Use the form below to simulate a donor registration and check whether the donor is <strong>genuine or fake</strong> based on your ML model.</p>
+    <form action="/predict" method="post" class="row g-3">
+      <div class="col-md-3">
+        <label for="age" class="form-label">Age</label>
+        <input type="number" class="form-control" id="age" name="age" required>
+      </div>
+      <div class="col-md-3">
+        <label for="donation_count" class="form-label">Donation Count</label>
+        <input type="number" class="form-control" id="donation_count" name="donation_count" required>
+      </div>
+      <div class="col-md-3">
+        <label for="has_referrer" class="form-label">Has Referrer? (1=Yes, 0=No)</label>
+        <input type="number" class="form-control" id="has_referrer" name="has_referrer" min="0" max="1" required>
+      </div>
+      <div class="col-md-3">
+        <label for="feedback_score" class="form-label">Feedback Score (1-5)</label>
+        <input type="number" class="form-control" id="feedback_score" name="feedback_score" min="1" max="5" required>
+      </div>
+      <div class="col-12 mt-3">
+        <button type="submit" class="btn btn-primary">Check Donor</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="footer">
+    <p>Developed by Raveena S • B.Tech AI & DS • Kongu Engineering College</p>
+  </div>
+</div>
+
+</body>
+</html>
